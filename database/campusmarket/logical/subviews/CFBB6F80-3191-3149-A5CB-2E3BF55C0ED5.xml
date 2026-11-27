@@ -66,6 +66,10 @@
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <bounds x="1010" y="830" width="280" height="200"/>
 </OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="D3F2E947-1C51-485A-B78A-FE74EA9DCEDF" otype="Entity" vid="D13B7329-B93E-4945-BD00-E763B1D4F055">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1010" y="1100" width="280" height="190"/>
+</OView>
 </objectViews>
 <connectors>
 <Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="0DBFEF84-CFE4-EA9C-D19F-E94AB8846841" otype="Relation" vid_source="709E77FA-C5F0-E262-CA46-39FDCE7F8078" vid_target="6DFA64DD-736D-9DC3-0D49-F1FE6DF5BE22">
@@ -237,6 +241,48 @@
 <points>
 <point x="815" y="900"/>
 <point x="1010" y="900"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="6DC692E6-798D-4A0E-A3C8-5FD46F53E993" otype="Relation" vid_source="99072278-6A5E-93AF-46D8-CC96219B6A5D" vid_target="D13B7329-B93E-4945-BD00-E763B1D4F055">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="815" y="780"/>
+<point x="930" y="780"/>
+<point x="930" y="1150"/>
+<point x="1010" y="1150"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="CFBBA39E-BD9E-4062-8C68-975CCB7A6EDE" otype="Relation" vid_source="99072278-6A5E-93AF-46D8-CC96219B6A5D" vid_target="D13B7329-B93E-4945-BD00-E763B1D4F055">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="815" y="810"/>
+<point x="900" y="810"/>
+<point x="900" y="1220"/>
+<point x="1010" y="1220"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="1C7A475B-EB84-4FEA-894E-D9EF818E6BC9" otype="Relation" vid_source="6DFA64DD-736D-9DC3-0D49-F1FE6DF5BE22" vid_target="D13B7329-B93E-4945-BD00-E763B1D4F055">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="869" y="400"/>
+<point x="1330" y="400"/>
+<point x="1330" y="1250"/>
+<point x="1290" y="1250"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="91F11DEC-4E16-4ACF-9E9D-82E4DCF985FD" otype="Relation" vid_source="D13B7329-B93E-4945-BD00-E763B1D4F055" vid_target="A12B017D-1911-4FE8-948A-88FBD03ADBDF">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1150" y="1100"/>
+<point x="1150" y="1030"/>
 </points>
 </Connector>
 </connectors>

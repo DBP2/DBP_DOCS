@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="report_sanction" directorySegmentName="seg_0" id="91F11DEC-4E16-4ACF-9E9D-82E4DCF985FD">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[제재의 근거가 된 신고. 신고 없이 관리자가 직접 내린 제재는 NULL]]></comment>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<sourcePk>E8A6D834-B3CD-429A-A16A-31C5BA5F84C1</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D3F2E947-1C51-485A-B78A-FE74EA9DCEDF</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>05B19E6B-2A82-4D23-B8E0-E0BF56E3767A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

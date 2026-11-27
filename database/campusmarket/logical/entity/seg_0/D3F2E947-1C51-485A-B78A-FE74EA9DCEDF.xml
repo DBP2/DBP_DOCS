@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D3F2E947-1C51-485A-B78A-FE74EA9DCEDF" name="REPORT">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[회원이 다른 회원을 신고한 1건. 관리자가 제재 대상을 고를 때 사용. 같은 신고자가 같은 대상·같은 거래로 두 번 신고할 수 없음(함수 기반 UNIQUE INDEX REPORT_DUP_UK, DDL에 직접 작성). 거래 없는 신고(TRADE_ID NULL)는 중복 허용]]></comment>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="REPORT_ID" id="85B23B08-63F9-458B-B996-4FA5BA0DE063">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[신고 번호 (PK, SEQ_REPORT)]]></comment>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="REPORT_TYPE" id="3DAFBB28-F297-47B9-9D23-03A3E32DCB31">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[신고 유형]]></comment>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="NO_SHOW" description="약속 불이행"/>
+<valueDef value="NO_DELIVERY" description="물품 미전달"/>
+<valueDef value="FRAUD" description="사기·허위 매물"/>
+<valueDef value="ABUSE" description="욕설"/>
+<valueDef value="ETC" description="기타"/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="REASON" id="C76E0744-A960-486F-A44B-399E2AFAF4F9">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[신고 내용]]></comment>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>1000</dataTypeSize>
+<ownDataTypeParameters>1000,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CREATED_AT" id="CB313EFD-0F48-4B66-A16B-0024E29B25BA">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[신고한 시각 (자동 기록)]]></comment>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TARGET_ID" id="E11D2339-8B99-4639-9A40-FE8680CAA10D">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[신고당한 회원 (FK → MEMBER)]]></comment>
+<generatorID>6DC692E6-798D-4A0E-A3C8-5FD46F53E993</generatorID>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<referedAttribute>6677A75E-C576-0059-2DDC-0AA25B2F8F6B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="REPORTER_ID" id="397AF050-7960-4BD7-BFAF-238DE647A124">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[신고한 회원 (FK → MEMBER). 자기 자신은 신고 불가(REPORT_SELF_CK)]]></comment>
+<generatorID>CFBBA39E-BD9E-4062-8C68-975CCB7A6EDE</generatorID>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<referedAttribute>6677A75E-C576-0059-2DDC-0AA25B2F8F6B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TRADE_ID" id="117E09DA-C744-46F1-B92E-A23EB6C98D39">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[신고가 생긴 거래 (FK → TRADE). 거래 없이 채팅·게시글로 신고하면 NULL]]></comment>
+<generatorID>1C7A475B-EB84-4FEA-894E-D9EF818E6BC9</generatorID>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<referedAttribute>B94F2F7E-B7F4-0AA4-78C1-087915B94183</referedAttribute>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E8A6D834-B3CD-429A-A16A-31C5BA5F84C1" name="REPORT PK">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>85B23B08-63F9-458B-B996-4FA5BA0DE063</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -19,7 +19,7 @@
 <Attribute name="SANCTION_ID" id="159AB832-2B06-4E8C-B6AA-1D3145E0AB90">
 <createdBy>lyw</createdBy>
 <createdTime>2026-10-26 12:00:00 UTC</createdTime>
-<comment><![CDATA[제재 번호 (PK, SANCTION_SEQ)]]></comment>
+<comment><![CDATA[제재 번호 (PK, SEQ_SANCTION)]]></comment>
 <ownerDesignName>campusmarket</ownerDesignName>
 <engineerTo>
 <item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
@@ -155,6 +155,23 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="REPORT_ID" id="29A3069C-051B-4A78-8EFC-CC34AB038696">
+<createdBy>lyw</createdBy>
+<createdTime>2026-11-25 05:00:00 UTC</createdTime>
+<comment><![CDATA[근거가 된 신고 (FK → REPORT). 신고 없이 관리자가 직접 제재하면 NULL]]></comment>
+<generatorID>91F11DEC-4E16-4ACF-9E9D-82E4DCF985FD</generatorID>
+<ownerDesignName>campusmarket</ownerDesignName>
+<engineerTo>
+<item key="A518C3FB-5317-A641-7DDD-F6A04F4E09C7" value="true"/>
+</engineerTo>
+<referedAttribute>85B23B08-63F9-458B-B996-4FA5BA0DE063</referedAttribute>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

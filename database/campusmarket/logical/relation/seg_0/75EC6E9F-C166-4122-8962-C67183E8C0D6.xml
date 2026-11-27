@@ -13,7 +13,7 @@
 <optionalTarget>true</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>3489EAAE-C57E-45DC-BD3E-EF52007ADB8B</sourceEntity>
-<targetCardinalityString>*</targetCardinalityString>
+<targetCardinalityString>1</targetCardinalityString>
 <targetEntity>AB75AB33-72E4-49F0-1707-7011F4E69A42</targetEntity>
 <transferable>true</transferable>
 <deleteRule>NO ACTION</deleteRule>
